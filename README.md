@@ -1,16 +1,16 @@
 <p align="center"><img src=".github/assets/app-icon.png" alt="Logo Automation Studio" width="68"></p>
 
 <p align="center">
-  <img src=".github/assets/hero.svg" alt="Automation Studio — ứng dụng Windows hỗ trợ đăng bài Fanpage và nhóm Facebook" width="100%">
-</p>
-
-<p align="center"><strong>Một ứng dụng Windows để chuẩn bị, đăng và theo dõi bài viết trên Fanpage và hội nhóm Facebook.</strong></p>
-
-<p align="center">
   <a href="https://github.com/quangmom05/automation-studio-updates/releases/latest/download/Automation-Studio-Setup.exe">
     <img src=".github/assets/download.svg" alt="Tải Automation Studio cho Windows — một tệp cài đặt EXE" width="360">
   </a>
 </p>
+
+<p align="center">
+  <img src=".github/assets/hero.svg" alt="Automation Studio — ứng dụng Windows hỗ trợ đăng bài Fanpage và nhóm Facebook" width="100%">
+</p>
+
+<p align="center"><strong>Một ứng dụng Windows để chuẩn bị, đăng và theo dõi bài viết trên Fanpage và hội nhóm Facebook.</strong></p>
 
 <p align="center">
   <a href="https://github.com/quangmom05/automation-studio-updates/releases/latest">Xem phiên bản mới nhất</a>
